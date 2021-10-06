@@ -1,5 +1,6 @@
 Dagur 1:
-- ioju
+- Szymon beyglaði vírana.
+- Jómundur setti upp mótorinn og led perurnar á breadboard.
 
 Dagur 2:
-- fff
+- 
