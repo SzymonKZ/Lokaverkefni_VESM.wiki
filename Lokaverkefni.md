@@ -11,7 +11,7 @@
 
 
 ### Myndband:
-
-
+- https://github.com/SzymonKZ/Lokaverkefni_VESM/blob/main/20211013_084903.mp4
 
 ### Ljósmynd af tengingu:
+- https://github.com/SzymonKZ/Lokaverkefni_VESM/blob/main/20211013_085031.jpg
