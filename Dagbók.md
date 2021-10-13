@@ -5,4 +5,13 @@
 ##### Dagur 2: 11/10/2021
 - Szymon kláraði að líma fótana og tengdi þá saman.
 - Jómundur kláraði að lóða allt á veroboard.
-- 
+
+##### Dagur 3: 13/10/2021
+- Szymon og Jómundur tengdu allt saman og kláruðu.
+
+
+### Myndband:
+
+
+
+### Ljósmynd af tengingu:
